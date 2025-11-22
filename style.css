@@ -1,0 +1,550 @@
+/* Import gaming font */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+#hero {
+    height: 100vh;
+    background: url(image/img1.jpg) center/cover no-repeat; /* gaming background image */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.hero-overlay {
+    background: rgba(0,0,0,0.6); /* semi-transparent overlay for readability */
+    padding: 40px;
+    text-align: center;
+    max-width: 600px;
+    border-radius: 20px;
+}
+
+.hero-overlay h1 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    color: #fff; /* white text */
+}
+
+.hero-overlay p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #fff; /* white text */
+}
+
+.hero-overlay button {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    border: none;
+    background: #ff4d4d;
+    color: #fff; /* button text white */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.hero-overlay button:hover {
+    background: #e60000;
+}
+
+/* Responsive for mobile */
+@media (max-width: 480px) {
+    .hero-overlay h1 { font-size: 1.5rem; }
+    .hero-overlay p { font-size: 1rem; }
+    .hero-overlay button { font-size: 1rem; padding: 10px 20px; }
+}
+/* Designed By Section */
+#designed-by {
+    padding: 60px 20px;
+    background: #0d0d0d; /* dark gaming background */
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+.designed-container {
+    max-width: 600px;
+    margin: 0 auto;
+    border: 2px solid #ff4d4d;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(0,0,0,0.7);
+    box-shadow: 0 0 20px #ff4d4d;
+    transition: 0.3s;
+}
+
+.designed-container:hover {
+    box-shadow: 0 0 40px #ff4d4d;
+}
+
+.designed-container i {
+    font-size: 3rem;
+    color: #ff4d4d;
+    margin-bottom: 20px;
+}
+
+.designed-container h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #fff;
+    text-shadow: 0 0 10px #ff4d4d;
+}
+
+.designed-container p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .designed-container i { font-size: 2.5rem; }
+    .designed-container h2 { font-size: 1.2rem; }
+    .designed-container p { font-size: 0.9rem; }
+}
+/* Puzzle Game Section */
+#puzzle-section {
+    padding: 50px 20px;
+    text-align: center;
+    background: #0a0a0a;
+    color: #fff;
+    font-family: 'Press Start 2P', cursive;
+}
+
+#puzzle-section h2 {
+    margin-bottom: 20px;
+    color: #ff4d4d;
+    text-shadow: 0 0 10px #ff4d4d;
+}
+
+#puzzle-loader {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #ff4d4d;
+}
+
+#puzzle-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 50px);
+    grid-gap: 5px;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.puzzle-tile {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.puzzle-tile:hover {
+    transform: scale(1.1);
+}
+
+/* Restart Button */
+#puzzle-restart {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff4d4d;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#puzzle-restart:hover {
+    background: #e60000;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    #puzzle-grid {
+        grid-template-columns: repeat(5, 40px);
+        grid-gap: 4px;
+    }
+
+    .puzzle-tile {
+        width: 40px;
+        height: 40px;
+    }
+}
+/* Platformer Section */
+#platformer-section {
+    padding: 50px 20px;
+    text-align: center;
+    background: #0a0a0a;
+    color: #fff;
+    font-family: 'Press Start 2P', cursive;
+    position: relative;
+}
+
+#platformer-section h2 {
+    margin-bottom: 20px;
+    color: #ff4d4d;
+    text-shadow: 0 0 10px #ff4d4d;
+}
+
+/* Loader */
+#platformer-loader {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    font-family: 'Press Start 2P', cursive;
+    color: #ff4d4d;
+}
+
+/* Game Canvas */
+#platformerCanvas {
+    display: block;
+    margin: 0 auto;
+    background: #111;
+    border: 2px solid #ff4d4d;
+    border-radius: 10px;
+}
+
+/* Score Display */
+#platformer-score {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+/* Restart Button */
+#platformer-restart {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff4d4d;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#platformer-restart:hover {
+    background: #e60000;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    #platformerCanvas { width: 90%; height: auto; }
+    #platformer-score { font-size: 1rem; }
+    #platformer-restart { font-size: 0.9rem; padding: 8px 15px; }
+}
+/* Gun Section */
+#gun-section {
+    padding: 60px 20px;
+    text-align: center;
+    background: #0a0a0a;
+    color: #fff;
+    font-family: 'Press Start 2P', cursive;
+}
+
+#gun-section h2 {
+    margin-bottom: 30px;
+    color: #ff4d4d;
+    text-shadow: 0 0 10px #ff4d4d;
+}
+
+/* Gun container */
+#gun-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+
+#gun {
+    position: relative;
+    width: 200px;
+    height: 50px;
+    transform-origin: 50% 50%;
+}
+
+/* Gun parts */
+#gun .barrel {
+    position: absolute;
+    width: 120px;
+    height: 12px;
+    background: #555;
+    top: 10px;
+    left: 60px;
+    border-radius: 4px;
+}
+
+#gun .body {
+    position: absolute;
+    width: 100px;
+    height: 20px;
+    background: #333;
+    top: 18px;
+    left: 30px;
+    border-radius: 4px;
+}
+
+#gun .stock {
+    position: absolute;
+    width: 40px;
+    height: 12px;
+    background: #222;
+    top: 22px;
+    left: 0;
+    border-radius: 4px;
+}
+
+#gun .handle {
+    position: absolute;
+    width: 12px;
+    height: 30px;
+    background: #444;
+    top: 20px;
+    left: 140px;
+    transform: rotate(30deg);
+    transform-origin: top center;
+    border-radius: 3px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    #gun { width: 140px; height: 35px; }
+    #gun .barrel { width: 80px; height: 8px; top: 7px; left: 45px; }
+    #gun .body { width: 70px; height: 14px; top: 12px; left: 20px; }
+    #gun .stock { width: 28px; height: 8px; top: 15px; left: 0; }
+    #gun .handle { width: 8px; height: 20px; top: 12px; left: 100px; transform: rotate(30deg); }
+}
+/* Background Image Section */
+#bg-section {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: url(image/gm.jpg) no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.bg-overlay {
+    text-align: center;
+    color: #fff;
+    background: rgba(0,0,0,0.5); /* dark overlay for readability */
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.bg-overlay h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.8rem;
+    color: #ff4d4d;
+    text-shadow: 0 0 10px #ff4d4d;
+    margin-bottom: 15px;
+}
+
+.bg-overlay p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.cta-btn {
+    padding: 10px 25px;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.8rem;
+    color: #111;
+    background: #00ffcc;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #00cc99;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    #bg-section { height: 300px; }
+    .bg-overlay h2 { font-size: 1.2rem; }
+    .bg-overlay p { font-size: 0.8rem; }
+    .cta-btn { font-size: 0.7rem; padding: 8px 18px; }
+}
+/* Latest Game Section */
+#latest-game {
+    padding: 50px 20px;
+    background: #0a0a0a;
+    color: #fff;
+    text-align: center;
+    font-family: 'Press Start 2P', cursive;
+}
+
+#latest-game h2 {
+    margin-bottom: 30px;
+    color: #ff4d4d;
+    text-shadow: 0 0 10px #ff4d4d;
+}
+
+/* Game card */
+.latest-game-card {
+    display: flex;
+    flex-direction: row;
+    background: #111;
+    border: 2px solid #00ffcc;
+    border-radius: 15px;
+    overflow: hidden;
+    max-width: 900px;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(0,255,204,0.5);
+}
+
+/* Game image */
+.latest-game-card img {
+    width: 50%;
+    object-fit: cover;
+}
+
+/* Text overlay */
+.game-text {
+    padding: 20px;
+    text-align: left;
+}
+
+.game-text h3 {
+    font-size: 1rem;
+    color: #ff4d4d;
+    margin-bottom: 10px;
+}
+
+.game-text p {
+    font-size: 0.8rem;
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .latest-game-card {
+        flex-direction: column;
+    }
+
+    .latest-game-card img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .game-text {
+        text-align: center;
+    }
+}
+/* Footer */
+#gaming-footer {
+    background: #0a0a0a;
+    color: #fff;
+    font-family: 'Press Start 2P', cursive;
+    padding: 40px 20px 20px;
+    border-top: 2px solid #00ffcc;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto 20px;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 10px;
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    color: #ff4d4d;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px #ff4d4d;
+}
+
+.footer-section p,
+.footer-section ul,
+.footer-section li,
+.footer-section a {
+    color: #00ffcc;
+    font-size: 0.8rem;
+    text-decoration: none;
+    list-style: none;
+}
+
+.footer-section ul {
+    padding: 0;
+}
+
+.footer-section li {
+    margin-bottom: 8px;
+}
+
+.footer-section a:hover {
+    color: #ff4d4d;
+}
+
+.social-icons a {
+    margin: 0 5px;
+    display: inline-block;
+}
+
+.social-icons img {
+    width: 24px;
+    height: 24px;
+    filter: drop-shadow(0 0 5px #00ffcc);
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    filter: drop-shadow(0 0 10px #ff4d4d);
+}
+
+.footer-copy {
+    font-size: 0.7rem;
+    color: #fff;
+    border-top: 1px solid #00ffcc;
+    padding-top: 10px;
+}
+
+/* Floating WhatsApp Icon */
+#whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+#whatsapp-float img {
+    width: 50px;
+    height: 50px;
+    filter: drop-shadow(0 0 10px #00ffcc);
+    transition: 0.3s;
+}
+
+#whatsapp-float img:hover {
+    filter: drop-shadow(0 0 20px #ff4d4d);
+}

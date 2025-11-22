@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaming Landing Page - Hero</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Hero Section -->
+<section id="hero">
+    <div class="hero-overlay">
+        <h1><i class="fas fa-gamepad"></i> Ultimate Gaming</h1>
+        <p>Experience the thrill. Test your skills!</p>
+        <button id="ctaBtn"><i class="fas fa-play"></i> Play Now</button>
+    </div>
+</section>
+<!-- Designed By Section -->
+<section id="designed-by">
+    <div class="designed-container">
+        <i class="fas fa-code"></i>
+        <h2>Designed by David Akapn</h2>
+        <p>Crafted with passion and creativity to deliver the ultimate gaming experience.</p>
+    </div>
+</section>
+<!-- Jump Platformer Game Section -->
+<section id="platformer-section">
+    <h2>Jump Platformer</h2>
+
+    <!-- Lazy Load Screen -->
+    <div id="platformer-loader">
+        <p>Created by David Akapn</p>
+        <p>Loading Game...</p>
+    </div>
+
+    <!-- Game Canvas -->
+    <canvas id="platformerCanvas"></canvas>
+
+    <!-- Score Display -->
+    <div id="platformer-score">Score: 0</div>
+
+    <!-- Restart Button -->
+    <button id="platformer-restart">Restart</button>
+</section>
+
+<script src="platformer.js"></script>
+<!-- Rotating Gun Section -->
+<section id="gun-section">
+    <h2>Weapon Showcase</h2>
+    <div id="gun-container">
+        <div id="gun">
+            <div class="barrel"></div>
+            <div class="body"></div>
+            <div class="stock"></div>
+            <div class="handle"></div>
+        </div>
+    </div>
+</section>
+
+<script src="gun.js"></script>
+<!-- Background Image Section -->
+<section id="bg-section">
+    <div class="bg-overlay">
+        <h2>Welcome to the Ultimate Gaming Experience</h2>
+        <p>Play, Explore, Conquer!</p>
+        <button class="cta-btn">Start Playing</button>
+    </div>
+</section>
+<!-- Latest Game Section -->
+<section id="latest-game">
+    <h2>Latest Game</h2>
+    <div class="latest-game-card">
+        <img src="image/im.jpg" alt="COD Game Image">
+        <div class="game-text">
+            <h3>Call of Duty</h3>
+            <p>Experience the ultimate FPS action in your browser. Take control, aim, and shoot your enemies in this COD-inspired game!</p>
+        </div>
+    </div>
+</section>
+<!-- Footer Section -->
+<footer id="gaming-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>About</h3>
+            <p>Ultimate Gaming Hub. Play, compete, and conquer!</p>
+        </div>
+        <div class="footer-section">
+            <h3>Links</h3>
+            <ul>
+                <li><a href="#hero-section">Home</a></li>
+                <li><a href="#latest-game">Latest Game</a></li>
+                <li><a href="#fps-section">FPS Game</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Follow</h3>
+            <div class="social-icons">
+                <a href="#"><img src="https://img.icons8.com/ios-filled/24/00ffcc/twitter.png"/></a>
+                <a href="#"><img src="https://img.icons8.com/ios-filled/24/00ffcc/instagram-new.png"/></a>
+                <a href="#"><img src="https://img.icons8.com/ios-filled/24/00ffcc/discord.png"/></a>
+            </div>
+        </div>
+    </div>
+    <p class="footer-copy">Design by David Akapn | © 2025 Ultimate Gaming Hub. All Rights Reserved.</p>
+</footer>
+
+<!-- Floating WhatsApp Icon -->
+<a href="https://wa.me/1234567890" target="_blank" id="whatsapp-float">
+    <img src="https://img.icons8.com/ios-filled/50/00ffcc/whatsapp.png" alt="WhatsApp">
+</a>
+
+<!-- Link to separate JS -->
+<script src="hero.js"></script>
+</body>
+</html>
+
